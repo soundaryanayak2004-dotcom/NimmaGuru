@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_apply.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_apply.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_guru_dashboard.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_guru_dashboard.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_guru_card.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_guru_card.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_appreciation.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_application_card.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_application_card.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_calendar.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_schedule_card.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_schedule_card.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_my_schedule.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_my_schedule.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_application.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_application.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_selected_slot.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_selected_slot.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_guru_schedule.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_guru_schedule.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_student_dashboard.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_student_dashboard.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_register.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_guru_edit_profile.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_guru_edit_profile.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_guru_detail.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_guru_detail.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_schedule_guru.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_schedule_guru.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/item_schedule_student.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/item_schedule_student.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_add_schedule.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_add_schedule.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_guru_list.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_guru_list.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-37:/layout/activity_applications.xml",
+        "source": "com.nimmaguru.app-main-40:/layout/activity_applications.xml"
+    }
+]
